@@ -1,14 +1,14 @@
 {
-  "minPB": 0.306,
+  "minPB": 0.3032,
   "maxPB": 1.3646,
   "medianPB": 0.59,
-  "hienTaiPB": 0.2851,
+  "hienTaiPB": 0.2843,
   "minPE": -530.7134,
   "maxPE": 345.8757,
   "medianPE": 15.34,
-  "hienTaiPE": 20.3007,
+  "hienTaiPE": 20.243,
   "minPS": 0.8766,
   "maxPS": 13.7962,
   "medianPS": 2.28,
-  "hienTaiPS": 1.766
+  "hienTaiPS": 1.761
 }
