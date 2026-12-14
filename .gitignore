@@ -1,0 +1,29 @@
+# ============================================================================
+# CDN2 công khai (finbook.com.vn/cdn2): KHÔNG đẩy file dữ liệu dạng thường.
+# Web chỉ đọc bản mã hoá (EJSON1) do azapi2023/8_MaHoaDuLieuPublic.js tạo.
+# File thường vẫn nằm ở máy để các script sinh dữ liệu đọc/ghi như cũ.
+# ============================================================================
+
+# Đã có bản mã hoá: pepbsum -> epepbsum, pepb -> epepb,
+# thitruong/loc*.json -> thitruong/loc*e
+/pepbsum/
+/pepb/
+/thitruong/locShort.json
+/thitruong/locnh.json
+/thitruong/locdn.json
+
+# Dữ liệu thường web không dùng (web dùng pr01, tradeProprietaryAndForeigns, cccd bản mã hoá)
+/thitruong/Per.json
+/thitruong/pr.json
+/thitruong/pr01.json
+/thitruong/tradeForeigns
+/thitruong/tradeProprietary
+/thitruong/tradeProprietaryAndForeigns.json
+/cocaucodong/
+/AllSectorMetrics_2010onwards.csv
+/SectorPB.csv
+/spebs.csv
+/spebsq.csv
+/HPG.json
+/2i.html
+.DS_Store
